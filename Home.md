@@ -1,6 +1,6 @@
 # EstateSales.NET API (Beta)
 
-Estimated Release Date: 9/27/2017
+Released 10/4/2017
 
 We will do our best to document how to use the EstateSales.NET API. Please keep in mind that this API is being opened up in Beta. This means we cannot guarantee that we won't change things around. We'll do our best to not change things, but it could happen. You've been warned! 👍 
 
