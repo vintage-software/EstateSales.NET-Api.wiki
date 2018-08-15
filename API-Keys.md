@@ -11,17 +11,17 @@ In order to use the EstateSales.NET API, you'll need to create an API key within
 
 ## Exchange *API Key* for *Access Token*:
 
-#### General Information
+#### Send HTTP POST request to this URL
 ```
-POST to https://www.estatesales.net/token
+https://www.estatesales.net/token
 ```
 
-#### Headers
+#### Headers Values
 ```
 Content-Type: application/x-www-form-urlencoded
 ```
 
-#### Body
+#### Body Values
 ```
 grant_type=refresh_token
 refresh_token={refreshTokenvalue}
